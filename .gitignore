@@ -1,0 +1,2 @@
+node_modules/Get-Content .gitignore
+.env
